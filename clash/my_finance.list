@@ -1,0 +1,15 @@
+# 金融服务：MT4/MT5(MetaQuotes)、IC Markets、币安补充
+# 币安主域名另走 blackmatrix7 Binance.list；MetaQuotes/ICMarkets 在 blackmatrix7 无清单(404)，以下为官方域名
+# MT4/MT5 MetaQuotes
+DOMAIN-SUFFIX,metaquotes.net
+DOMAIN-SUFFIX,mql5.com
+DOMAIN-SUFFIX,mql4.com
+DOMAIN-SUFFIX,metatrader5.com
+DOMAIN-SUFFIX,metatrader4.com
+# IC Markets
+DOMAIN-SUFFIX,icmarkets.com
+DOMAIN-SUFFIX,icmarkets.eu
+DOMAIN-SUFFIX,icmarkets.global
+DOMAIN-SUFFIX,cfixapi.com
+# IC Markets FIX 服务器 IP
+IP-CIDR,145.241.197.73/32,no-resolve
