@@ -1,0 +1,44 @@
+# 金融服务：币安(Binance)、IC Markets/IC、MT4/MT5(MetaQuotes)
+# 币安另有 blackmatrix7 Binance.list；MetaQuotes/ICMarkets 在 blackmatrix7 无清单(404)
+# === Binance 补充 ===
+HOST-SUFFIX,binance.info,金融服务
+HOST-SUFFIX,binance.org,金融服务
+HOST-SUFFIX,binance.net,金融服务
+HOST-SUFFIX,binance.co,金融服务
+HOST-SUFFIX,binance.cc,金融服务
+HOST-SUFFIX,binance.us,金融服务
+HOST-SUFFIX,binance.vision,金融服务
+HOST-SUFFIX,binance.charity,金融服务
+HOST-SUFFIX,binanceapi.com,金融服务
+HOST-SUFFIX,bnappzh.com,金融服务
+HOST-SUFFIX,binancezh.com,金融服务
+HOST-SUFFIX,binancezh.net,金融服务
+HOST-SUFFIX,binancezh.pro,金融服务
+HOST-SUFFIX,binancezh.cc,金融服务
+HOST-SUFFIX,binancezh.biz,金融服务
+HOST-SUFFIX,binancezh.be,金融服务
+HOST-SUFFIX,binancezh.info,金融服务
+HOST-SUFFIX,binancezh.top,金融服务
+HOST-SUFFIX,binancezh.sh,金融服务
+HOST-SUFFIX,binancezh.ink,金融服务
+# === IC Markets / IC ===
+HOST-SUFFIX,ic.com,金融服务
+HOST-SUFFIX,icmarkets.com,金融服务
+HOST-SUFFIX,icmarkets.com.au,金融服务
+HOST-SUFFIX,icmarkets.eu,金融服务
+HOST-SUFFIX,icmarkets.co.ke,金融服务
+HOST-SUFFIX,icmarkets.global,金融服务
+HOST-SUFFIX,ictrading.com,金融服务
+HOST-SUFFIX,ctrader.com,金融服务
+HOST-SUFFIX,ctraderapi.com,金融服务
+HOST-SUFFIX,cfixapi.com,金融服务
+# IC Markets FIX 服务器 IP
+IP-CIDR,145.241.197.73/32,金融服务
+# === MT4/MT5 MetaQuotes ===
+HOST-SUFFIX,mql5.com,金融服务
+HOST-SUFFIX,mql5.net,金融服务
+HOST-SUFFIX,mql4.com,金融服务
+HOST-SUFFIX,metaquotes.net,金融服务
+HOST-SUFFIX,metatrader5.com,金融服务
+HOST-SUFFIX,metatrader4.com,金融服务
+HOST-SUFFIX,mt5.com,金融服务
