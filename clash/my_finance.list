@@ -1,15 +1,44 @@
-# 金融服务：MT4/MT5(MetaQuotes)、IC Markets、币安补充
-# 币安主域名另走 blackmatrix7 Binance.list；MetaQuotes/ICMarkets 在 blackmatrix7 无清单(404)，以下为官方域名
-# MT4/MT5 MetaQuotes
-DOMAIN-SUFFIX,metaquotes.net
-DOMAIN-SUFFIX,mql5.com
-DOMAIN-SUFFIX,mql4.com
-DOMAIN-SUFFIX,metatrader5.com
-DOMAIN-SUFFIX,metatrader4.com
-# IC Markets
+# 金融服务：币安(Binance)、IC Markets/IC、MT4/MT5(MetaQuotes)
+# 币安另有 blackmatrix7 Binance.list；MetaQuotes/ICMarkets 在 blackmatrix7 无清单(404)
+# === Binance 补充 ===
+DOMAIN-SUFFIX,binance.info
+DOMAIN-SUFFIX,binance.org
+DOMAIN-SUFFIX,binance.net
+DOMAIN-SUFFIX,binance.co
+DOMAIN-SUFFIX,binance.cc
+DOMAIN-SUFFIX,binance.us
+DOMAIN-SUFFIX,binance.vision
+DOMAIN-SUFFIX,binance.charity
+DOMAIN-SUFFIX,binanceapi.com
+DOMAIN-SUFFIX,bnappzh.com
+DOMAIN-SUFFIX,binancezh.com
+DOMAIN-SUFFIX,binancezh.net
+DOMAIN-SUFFIX,binancezh.pro
+DOMAIN-SUFFIX,binancezh.cc
+DOMAIN-SUFFIX,binancezh.biz
+DOMAIN-SUFFIX,binancezh.be
+DOMAIN-SUFFIX,binancezh.info
+DOMAIN-SUFFIX,binancezh.top
+DOMAIN-SUFFIX,binancezh.sh
+DOMAIN-SUFFIX,binancezh.ink
+# === IC Markets / IC ===
+DOMAIN-SUFFIX,ic.com
 DOMAIN-SUFFIX,icmarkets.com
+DOMAIN-SUFFIX,icmarkets.com.au
 DOMAIN-SUFFIX,icmarkets.eu
+DOMAIN-SUFFIX,icmarkets.co.ke
 DOMAIN-SUFFIX,icmarkets.global
+DOMAIN-SUFFIX,ictrading.com
+DOMAIN-SUFFIX,ctrader.com
+DOMAIN-SUFFIX,ctraderapi.com
 DOMAIN-SUFFIX,cfixapi.com
 # IC Markets FIX 服务器 IP
 IP-CIDR,145.241.197.73/32,no-resolve
+# === MT4/MT5 MetaQuotes ===
+DOMAIN-SUFFIX,mql5.com
+DOMAIN-SUFFIX,mql5.net
+DOMAIN-SUFFIX,mql4.com
+DOMAIN-SUFFIX,metaquotes.net
+DOMAIN-SUFFIX,metatrader5.com
+DOMAIN-SUFFIX,metatrader4.com
+DOMAIN-SUFFIX,mt5.com
